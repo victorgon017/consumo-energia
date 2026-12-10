@@ -14,19 +14,22 @@ O programa utiliza a linguagem de programação Python.
 Consumo mensal = potencia . tempo médio de uso . 30 / 1000.
 
 Custo estimado = Consumo mensal . Custo por kWh (0,75).
+
+## ▶️ Como executar
+
+**Pré-requisito:** Python 3 instalado.
+
+1. Clone este repositório.
+2. Abra a pasta do projeto no terminal.
+3. Execute o comando:
+
+```bash
+python app.py
 ```
 
-## 🚀 Como executar o programa
+4. Informe os dados solicitados pelo programa.
 
-### 📋 Pré-requisito
-* Ter o **Python 3** instalado no computador.
+## 🎓 Contexto acadêmico
 
-### ⚙️ Passo a passo
-Informe ao programa:
-- O nome do eletrodoméstico
-- A potência do aparelho em Watts (W)
-- O tempo médio de uso em horas (H)
-  
-Com esses dados, o programa irá calcula o consumo mensal (kWh) e o custo estimado (R$)
-
+Projeto acadêmico desenvolvido como parte de atividades de formação em Desenvolvimento de Sistemas, com o objetivo de aplicar conhecimentos de programação, operações matemáticas e entrada e processamento de dados.
 
